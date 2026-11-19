@@ -18,7 +18,8 @@ Personal portfolio of Shafeek Sidhiqu, an information security professional with
 - Hosted on GitHub Pages from the `main` branch
 
 ## Files
-- `index.html`: the whole site
+- `index.html`: the governance, risk and compliance (GRC) profile
+- `appsec.html`: the application security profile, for technical roles
 - `profile.jpg`: profile photo shown in the hero
 - `favicon.svg`: browser tab icon
 
