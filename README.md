@@ -8,8 +8,8 @@ Personal portfolio of Shafeek Sidhiqu, an information security professional with
 - **Hero:** introduction, key numbers and links
 - **What I bring:** governance and risk, privacy and compliance, security testing
 - **Projects:** ISO 27001 risk register, security policy documentation, Websec4U scanner, VAPT capstone
-- **About me:** summary beside the career timeline (Document Controller, CERT-K, ICT Academy of Kerala)
-- **Skills**, **Credentials** and **Contact**
+- **About me:** summary and credentials pinned beside the career timeline (Document Controller, CERT-K, ICT Academy of Kerala), then education
+- **Skills** and **Contact**
 
 The application security page (`appsec.html`) leads with written-up findings instead.
 
@@ -23,6 +23,8 @@ The application security page (`appsec.html`) leads with written-up findings ins
 - `index.html`: the governance, risk and compliance (GRC) profile
 - `appsec.html`: the application security profile, for technical roles
 - `style.css`: shared styles for both pages
+- `Shafeek_Sidhiqu_Resume.pdf`: resume, linked from the Download CV buttons
+- `og-image.jpg`: preview image shown when a page link is shared
 - `profile.jpg`: profile photo shown in the hero
 - `favicon.svg`: browser tab icon
 
